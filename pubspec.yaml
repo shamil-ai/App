@@ -65,20 +65,19 @@ flutter:
 
 flutter_launcher_icons:
   android: true
-  ios: true
+  ios: false
   image_path: "assets/icon/app_icon.png"
   adaptive_icon_background: "#059669"
   adaptive_icon_foreground: "assets/icon/app_icon.png"
   web:
-    generate: true
-    image_path: "assets/icon/app_icon.png"
-    background_color: "#059669"
-    theme_color: "#059669"
+    generate: false
 
 flutter_native_splash:
   color: "#059669"
   image: "assets/icon/app_icon.png"
+  android: true
+  ios: false
+  web: false
   android_12:
     image: "assets/icon/app_icon.png"
     color: "#059669"
-  web: true
