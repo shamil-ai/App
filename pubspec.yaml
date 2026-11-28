@@ -1,0 +1,84 @@
+name: manhajul_hidaya
+description: Manhajul Hidaya Da'wa Campus official mobile and web app clone.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: 14.2.7
+  video_player: 2.9.2
+  url_launcher: 6.3.1
+  font_awesome_flutter: 10.7.0
+  shared_preferences: 2.3.2
+  image_picker: 1.1.2
+  http: 1.2.2
+  webview_flutter: 4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 4.0.0
+  flutter_launcher_icons: 0.14.1
+  flutter_native_splash: 2.4.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/main/main/
+    - assets/main/festhome/
+    - assets/main/projects/
+    - assets/icon/
+    - assets/data/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-300.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins-400.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-500.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-600.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-700.ttf
+          weight: 700
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts/Pacifico-400.ttf
+          weight: 400
+    - family: NotoSansMalayalam
+      fonts:
+        - asset: assets/fonts/NotoSansMalayalam-400.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSansMalayalam-500.ttf
+          weight: 500
+        - asset: assets/fonts/NotoSansMalayalam-600.ttf
+          weight: 600
+        - asset: assets/fonts/NotoSansMalayalam-700.ttf
+          weight: 700
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#059669"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#059669"
+    theme_color: "#059669"
+
+flutter_native_splash:
+  color: "#059669"
+  image: "assets/icon/app_icon.png"
+  android_12:
+    image: "assets/icon/app_icon.png"
+    color: "#059669"
+  web: true

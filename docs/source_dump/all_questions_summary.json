@@ -1,0 +1,1119 @@
+[
+  {
+    "intent": "GENERAL_OVERVIEW",
+    "topic": "General Information / Institution Overview",
+    "keywords": [
+      "academy",
+      "campus",
+      "college",
+      "dawa campus",
+      "details",
+      "manhaj",
+      "manhajul hidaya",
+      "school",
+      "അറിയണം",
+      "ആമുഖം",
+      "എന്താണ്",
+      "മൻഹജ്",
+      "സ്ഥാപനം"
+    ],
+    "sample_questions": [
+      "മൻഹജുൽ ഹിദായ എന്താണ്?",
+      "Manhajul Hidaya enthanu?",
+      "What is Manhajul Hidaya?",
+      "മൻഹജുൽ ഹിദായ എന്തുതരം സ്ഥാപനമാണ്?",
+      "Al Manhajul Hidaya brief explanation?",
+      "Al Manhajul Hidaya clear overview tharumo?",
+      "Al Manhajul Hidaya dars ano college ano?",
+      "Al Manhajul Hidaya details parayamo?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായ (Al Manhajul Hidaya Da'wa Campus / Manhajul Hidaya Islamic Academy) എന്നത് കേരളത്തിൽ മലപ്പുറം ജില്ലയിലെ കൊണ്ടോട്ടി നെടിയിരുപ്പിൽ സ്ഥിതി ചെയ്യുന്ന പ്രമുഖ ഇസ്ലാമിക് വിദ്യാഭ്യാസ സ്ഥാപനമാണ്. പരമ്പരാഗത ഇസ്ലാമിക വിജ്ഞാനവും ആധുനിക സാങ്കേതിക വിദ്യാഭ്യാസവും കോർത്തിണക്കി സമൂഹത്തിന് ഉപകരിക്കുന്ന ഇസ്ലാമിക പണ്ഡിതന്മാരെ വാർത്തെടുക്കുക എന്നതാണ് സ്ഥാപനത്തിന്റെ ലക്ഷ്യം. ഇത് ബുഖാരി ഇസ്ലാമിക് ദാവാ കോളേജുമായി (Bukhari Islamic Dawah College) ഔദ്യോഗികമായി അഫിലിയേറ്റ് ചെയ്തിട്ടുള്ളതാണ്."
+  },
+  {
+    "intent": "ADMISSION_STATUS_2026",
+    "topic": "Admission Status & 2026-27 Application",
+    "keywords": [
+      "2026-27",
+      "admission",
+      "admissions",
+      "cheran",
+      "open",
+      "അഡ്മിഷൻ",
+      "അപേക്ഷ",
+      "ആരംഭിച്ചോ",
+      "ചേരാൻ",
+      "പ്രവേശനം",
+      "സീറ്റ്"
+    ],
+    "sample_questions": [
+      "Manhajul Hidaya-il admission undo?",
+      "2026-27 അഡ്മിഷൻ തുടങ്ങിയോ?",
+      "2026-27 admission thudangiyo? Admission",
+      "2026-27 admission thudangiyo? Manhajil",
+      "2026-27 admission thudangiyo? ഇവിടെ",
+      "2026-27 admission thudangiyo? മൻഹജിൽ",
+      "2026-27 അഡ്മിഷൻ തുടങ്ങിയോ? Admission",
+      "2026-27 അഡ്മിഷൻ തുടങ്ങിയോ? Manhajil"
+    ],
+    "answer": "2026-27 അധ്യയന വർഷത്തേക്കുള്ള അഡ്മിഷൻ മൻഹജുൽ ഹിദായയിൽ നിലവിൽ ആരംഭിച്ചിട്ടുണ്ട്! താല്പര്യമുള്ളവർക്ക് വെബ്സൈറ്റിലെ 'Admission Form' പേജ് (`manhajulhidaya.vercel.app/admission.html`) വഴി ഓൺലൈനായി അപേക്ഷ സമർപ്പിക്കാവുന്നതാണ്."
+  },
+  {
+    "intent": "ADMISSION_PORTAL_HOW_TO_APPLY",
+    "topic": "Online Admission Portal & How to Apply",
+    "keywords": [
+      "admission form link",
+      "how to apply",
+      "link",
+      "online application",
+      "portal",
+      "url",
+      "അപ്ലൈ ചെയ്യാൻ",
+      "ലിങ്ക്",
+      "വെബ്സൈറ്റ് വഴി"
+    ],
+    "sample_questions": [
+      "അഡ്മിഷൻ എങ്ങനെ എടുക്കാം?",
+      "Admission engane edukkaam?",
+      "How can I apply for admission?",
+      "Admission എങ്ങനെ apply ചെയ്യാം?",
+      "Admission-nu admission form link tharumo?",
+      "Admission-nu admission portal link entha?",
+      "Admission-nu admission.html link aano?",
+      "Admission-nu direct link for admission form?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയുടെ ഔദ്യോഗിക ഓൺലൈൻ അഡ്മിഷൻ പോർട്ടൽ വഴി പ്രവേശനത്തിന് അപേക്ഷിക്കാം. ലിങ്ക്: `https://manhajulhidaya.vercel.app/admission.html`. വെബ്സൈറ്റിലെ 'Admission Form' ലിങ്കിൽ ക്ലിക്ക് ചെയ്ത് ആവശ്യമായ വിവരങ്ങൾ പൂരിപ്പിച്ച് സമർപ്പിക്കാം."
+  },
+  {
+    "intent": "FESTIVAL_OVERVIEW",
+    "topic": "Alif / Manhaj Festival Overview (Alif 2k26)",
+    "keywords": [
+      "alif",
+      "alif 2k26",
+      "alif fest",
+      "arts fest",
+      "festival",
+      "manhaj festival",
+      "അലിഫ്",
+      "കലാമേള",
+      "ഫെസ്റ്റ്",
+      "മത്സരങ്ങൾ",
+      "മേള"
+    ],
+    "sample_questions": [
+      "മൻഹജുൽ ഫെസ്റ്റിവൽ എന്താണ്?",
+      "Manhaj Festival enthanu?",
+      "What is Manhaj Festival?",
+      "Alif 2k26 arts fest entha?",
+      "Alif 2k26 details parayamo?",
+      "Alif 2k26 entha?",
+      "Alif 2k26 summary entha?",
+      "Alif 2k26 why conducted?"
+    ],
+    "answer": "അലിഫ് (Alif / Manhaj Festival / Alif 2k26) എന്നത് മൻഹജുൽ ഹിദായ വിദ്യാർത്ഥികളുടെ കലാ-സാംസ്കാരിക സർഗ്ഗാത്മക കഴിവുകൾ പ്രകടിപ്പിക്കുന്നതിനായി സംഘടിപ്പിക്കുന്ന പ്രമുഖ വാർഷിക ആർട്സ് ഫെസ്റ്റിവലാണ്. ഇസ്ലാമിക സംസ്കാരവും സർഗ്ഗാത്മകതയും ആഘോഷിക്കുന്ന മനോഹരമായ കലാമേളയാണിത്."
+  },
+  {
+    "intent": "AFFILIATION_INFO",
+    "topic": "Institutional Affiliation",
+    "keywords": [
+      "affiliation",
+      "bukhari",
+      "dawah college",
+      "അംഗീകാരം",
+      "അഫിലിയേറ്റ്",
+      "അഫിലിയേഷൻ",
+      "ഏതുമായി ബന്ധപ്പെട്ടതാണ്",
+      "കോളേജ്",
+      "ബുഖാരി"
+    ],
+    "sample_questions": [
+      "Bukhari Islamic Dawah College affiliation undo? Manhaj",
+      "Bukhari Islamic Dawah College affiliation undo? Manhajul Hidaya",
+      "Bukhari Islamic Dawah College affiliation undo? മൻഹജുൽ ഹിദായ",
+      "Bukhari Islamic Dawah College affiliation undo? മൻഹജ്",
+      "Bukhari Islamic Dawah College affiliation undo? സ്ഥാപനം",
+      "Bukhari affiliation undoo? Manhaj",
+      "Bukhari affiliation undoo? Manhajul Hidaya",
+      "Bukhari affiliation undoo? മൻഹജുൽ ഹിദായ"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായ (Manhajul Hidaya) പ്രശസ്തമായ ബുഖാരി ഇസ്ലാമിക് ദാവാ കോളേജുമായി (Bukhari Islamic Dawah College) ഔദ്യോഗികമായി അഫിലിയേറ്റ് ചെയ്തിട്ടുള്ള സ്ഥാപനമാണ്."
+  },
+  {
+    "intent": "KEY_STATISTICS",
+    "topic": "Key Statistics & Operational History",
+    "keywords": [
+      "10+ years",
+      "30+ alumni",
+      "48+ students",
+      "alumni",
+      "count",
+      "history",
+      "legacy",
+      "students",
+      "അലൂംനി",
+      "എത്ര കുട്ടികൾ",
+      "എത്ര വർഷം",
+      "പഴക്കം",
+      "പാരമ്പര്യം",
+      "സ്ഥാപനങ്ങൾ"
+    ],
+    "sample_questions": [
+      "10 years undo manhajin? Manhaj",
+      "10 years undo manhajin? Manhajul Hidaya",
+      "10 years undo manhajin? മൻഹജിന്",
+      "10 years undo manhajin? മൻഹജുൽ ഹിദായക്ക്",
+      "10+ years legacy?",
+      "30 alumni undo? Manhaj",
+      "30 alumni undo? Manhajul Hidaya",
+      "30 alumni undo? മൻഹജിന്"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായക്ക് 10-ലേറെ വർഷത്തെ പ്രവർത്തന പാരമ്പര്യമുണ്ട് (10+ Years Legacy). 30-ലധികം വിജയികളായ അലൂംനികളും (Alumni), നിലവിൽ പഠിക്കുന്ന 48-ലധികം വിദ്യാർത്ഥികളും (Active Students), 2-ൽ പരം സ്ഥാപനങ്ങളും/പഠന വിഭാഗങ്ങളും ഇതിന്റെ ഭാഗമായി പ്രവർത്തിക്കുന്നു."
+  },
+  {
+    "intent": "LOCATION_ADDRESS",
+    "topic": "Campus Location & Physical Address",
+    "keywords": [
+      "673638",
+      "address",
+      "evide",
+      "kondotty",
+      "location",
+      "malappuram",
+      "nediyiruppu",
+      "pin",
+      "place",
+      "where",
+      "എവിടെ",
+      "കൊണ്ടോട്ടി",
+      "നെടിയിരുപ്പ്",
+      "മലപ്പുറം",
+      "സ്ഥലം"
+    ],
+    "sample_questions": [
+      "Campus Centre Nediyiruppu ആണോ?",
+      "Campus Nediyiruppu evideya?",
+      "Campus address entha?",
+      "Campus address parayamo?",
+      "Campus ethu district-il aanu?",
+      "Campus ethu sthalatha ullath?",
+      "Campus evde",
+      "Campus evida"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയുടെ ഔദ്യോഗിക വിലാസം:\nAl Manhajul Hidaya, Centre Nediyiruppu, Kondotty, Malappuram DT, Kerala, India – 673638.\n(മലപ്പുറം ജില്ലയിൽ കൊണ്ടോട്ടിക്ക് സമീപമുള്ള നെടിയിരുപ്പ് സെന്ററിലാണ് ക്യാമ്പസ് സ്ഥിതി ചെയ്യുന്നത്)."
+  },
+  {
+    "intent": "HOW_TO_REACH",
+    "topic": "How to Reach / Travel Route",
+    "keywords": [
+      "bus",
+      "enganeyetham",
+      "reach",
+      "route",
+      "route map",
+      "transport",
+      "എങ്ങനെ എത്തും",
+      "എത്തിച്ചേരാൻ",
+      "കരിപ്പൂർ",
+      "വരാൻ",
+      "വഴി"
+    ],
+    "sample_questions": [
+      "Kondotty ninnu evidekk povenam? Manhaj-ilekku",
+      "Kondotty ninnu evidekk povenam? Nediyiruppu-lekku",
+      "Kondotty ninnu evidekk povenam? അവിടേക്ക്",
+      "Kondotty ninnu evidekk povenam? ക്യാമ്പസിലേക്ക്",
+      "Kondotty ninnu evidekk povenam? മൻഹജിലേക്ക്",
+      "Kondotty to Nediyiruppu distance engane? Manhaj-ilekku",
+      "Kondotty to Nediyiruppu distance engane? Nediyiruppu-lekku",
+      "Kondotty to Nediyiruppu distance engane? അവിടേക്ക്"
+    ],
+    "answer": "കേരളത്തിലെ മലപ്പുറം ജില്ലയിലുള്ള കൊണ്ടോട്ടി നെടിയിരുപ്പിലാണ് (Centre Nediyiruppu, Kondotty - 673638) മൻഹജുൽ ഹിദായ ക്യാമ്പസ് സ്ഥിതി ചെയ്യുന്നത്. കൊണ്ടോട്ടി ടൗണിൽ നിന്ന് നെടിയിരുപ്പ് സെന്ററിലേക്ക് റോഡ് മാർഗ്ഗം എളുപ്പത്തിൽ എത്തിച്ചേരാം."
+  },
+  {
+    "intent": "INSTITUTION_ABOUT",
+    "topic": "About Manhajul Hidaya",
+    "keywords": [
+      "about",
+      "about us",
+      "profile",
+      "മൻഹജ്",
+      "വിദ്യാഭ്യാസ സ്ഥാപനം",
+      "വിവരണം",
+      "സ്ഥാപനത്തെക്കുറിച്ച്"
+    ],
+    "sample_questions": [
+      "Manhaj profile about section text?",
+      "Manhaj profile about us summary?",
+      "Manhaj profile complete overview?",
+      "Manhaj profile complete profile entha?",
+      "Manhaj profile dawa campus description?",
+      "Manhaj profile full story in short?",
+      "Manhaj profile institution profile?",
+      "Manhaj profile overview in simple words?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായ ബുഖാരി ഇസ്ലാമിക് ദാവാ കോളേജുമായി അഫിലിയേറ്റ് ചെയ്ത് പ്രവർത്തിക്കുന്ന പ്രമുഖ ഇസ്ലാമിക വിദ്യാഭ്യാസ സ്ഥാപനമാണ്. പരമ്പരാഗത ഇസ്ലാമിക വിജ്ഞാനവും ഇംഗ്ലീഷ്, അറബിക്, ഉർദു തുടങ്ങിയ ഭാഷാ പഠനങ്ങളും സാങ്കേതിക വിദ്യാഭ്യാസവും നൽകി സമൂഹത്തിന് നന്മ ചെയ്യുന്ന പണ്ഡിതന്മാരെ നിർമ്മിക്കുക എന്നതാണ് സ്ഥാപനത്തിന്റെ ലക്ഷ്യം."
+  },
+  {
+    "intent": "MISSION_VISION",
+    "topic": "Mission, Vision & Moral-Technical Educational Synthesis",
+    "keywords": [
+      "aim",
+      "laksyam",
+      "mission",
+      "purpose",
+      "technical",
+      "values",
+      "vision",
+      "ഉദ്ദേശം",
+      "ഉദ്ദേശ്യം",
+      "ഗുണം",
+      "ലക്ഷ്യം"
+    ],
+    "sample_questions": [
+      "Manhaj aim enthanu?",
+      "Manhaj core philosophy entha?",
+      "Manhaj ethinu vendiya thudangiyath?",
+      "Manhaj laksyam entha?",
+      "Manhaj mission entha?",
+      "Manhaj motto entha?",
+      "Manhaj nurturing values motto aano?",
+      "Manhaj objective entha?"
+    ],
+    "answer": "സന്മാർഗിക സാംസ്കാരിക മൂല്യങ്ങളും (Moral Values) ഉയർന്ന സാങ്കേതിക നിലവാരമുള്ള ആധുനിക വിദ്യാഭ്യാസവും (Contemporary Technical Education) സമന്വയിപ്പിച്ച് സമൂഹത്തിന് നന്മ ചെയ്യുന്ന ഉന്നത നിലവാരമുള്ള ഇസ്ലാമിക പണ്ഡിതന്മാരെ വാർത്തെടുക്കുക എന്നതാണ് മൻഹജുൽ ഹിദായയുടെ പ്രധാന ലക്ഷ്യവും വിഷനും."
+  },
+  {
+    "intent": "LANGUAGES_TAUGHT",
+    "topic": "Multilingual Language Studies (English, Arabic, Urdu)",
+    "keywords": [
+      "arabic",
+      "bhasha",
+      "english",
+      "language",
+      "languages",
+      "padippikkum",
+      "urdu",
+      "അറബിക്",
+      "ഇംഗ്ലീഷ്",
+      "ഉർദു",
+      "പഠിപ്പിക്കും",
+      "ഭാഷകൾ"
+    ],
+    "sample_questions": [
+      "Arabic പഠനമുണ്ടോ? Manhaj",
+      "Arabic പഠനമുണ്ടോ? Manhajil",
+      "Arabic പഠനമുണ്ടോ? ഇവിടെ",
+      "Arabic പഠനമുണ്ടോ? മൻഹജിൽ",
+      "English പഠിപ്പിക്കുമോ? Manhaj",
+      "English പഠിപ്പിക്കുമോ? Manhajil",
+      "English പഠിപ്പിക്കുമോ? ഇവിടെ",
+      "English പഠിപ്പിക്കുമോ? മൻഹജിൽ"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയിൽ ഇംഗ്ലീഷ് (English), അറബിക് (Arabic), ഉർദു (Urdu) തുടങ്ങിയ വിവിധ ഭാഷകളിൽ തീവ്ര പരിശീലനവും ഭാഷാ പഠനവും (Language Studies) നൽകുന്നുണ്ട്. ക്ലാസിക്കൽ ഇസ്ലാമിക ഗ്രന്ഥങ്ങൾ വ്യക്തമായി മനസ്സിലാക്കാനും ലോകമെമ്പാടും പ്രബോധനം നടത്താനും ഇത് വിദ്യാർത്ഥികളെ സഹായിക്കുന്നു."
+  },
+  {
+    "intent": "ACADEMIC_SUBJECTS",
+    "topic": "Academic Curriculum & Learning Approach",
+    "keywords": [
+      "aqeeda",
+      "curriculum",
+      "fiqh",
+      "subjects",
+      "syllabus",
+      "പഠനം",
+      "പഠിപ്പിക്കുന്നത്",
+      "പാഠ്യവിഷയങ്ങൾ",
+      "വിഷയങ്ങൾ"
+    ],
+    "sample_questions": [
+      "Manhaj bukhari syllabus aano?",
+      "Manhaj curriculum entha?",
+      "Manhaj dawa syllabus aano?",
+      "Manhaj enthokke vishayangal padippikkunnu?",
+      "Manhaj fiqh aqeeda padippikkumo?",
+      "Manhaj general subjects padippikkumo?",
+      "Manhaj islamic subjects undo?",
+      "Manhaj religious and general education included?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയിൽ ഇസ്ലാമിക കർമ്മശാസ്ത്രം (Fiqh), ദൈവशास्त्रം (Theology/Aqeeda), ഖുർആൻ-ഹദീസ് പഠനങ്ങൾ എന്നിവയോടൊപ്പം ഇംഗ്ലീഷ്, അറബിക്, ഉർദു ഭാഷാ പഠനങ്ങളും സാങ്കേതിക വിദ്യാഭ്യാസ മാർഗ്ഗങ്ങളും ഉൾപ്പെടുത്തിയ വിശാലമായ പാഠ്യപദ്ധതിയാണുള്ളത്."
+  },
+  {
+    "intent": "ELIGIBLE_CLASSES_8_9_11",
+    "topic": "Officially Supported Classes (8th, 9th, 11th / Plus One)",
+    "keywords": [
+      "11th",
+      "8th",
+      "9th",
+      "class",
+      "classes",
+      "plus one",
+      "standard",
+      "എട്ടാം ക്ലാസ്",
+      "ഏത് ക്ലാസ്",
+      "ഒൻപതാം ക്ലാസ്",
+      "ക്ലാസുകൾ",
+      "പ്ലസ് വൺ"
+    ],
+    "sample_questions": [
+      "11-ാം ക്ലാസ്സിൽ (പ്ലസ് വൺ) അഡ്മിഷൻ ഉണ്ടോ? Admission",
+      "11-ാം ക്ലാസ്സിൽ (പ്ലസ് വൺ) അഡ്മിഷൻ ഉണ്ടോ? Manhajil",
+      "11-ാം ക്ലാസ്സിൽ (പ്ലസ് വൺ) അഡ്മിഷൻ ഉണ്ടോ? അഡ്മിഷൻ",
+      "11-ാം ക്ലാസ്സിൽ (പ്ലസ് വൺ) അഡ്മിഷൻ ഉണ്ടോ? മൻഹജിൽ",
+      "11th class?",
+      "11th std admission undo? Admission",
+      "11th std admission undo? Manhajil",
+      "11th std admission undo? അഡ്മിഷൻ"
+    ],
+    "answer": "2026-27 അധ്യയന വർഷത്തിൽ മൻഹജുൽ ഹിദായയിൽ 8th Standard (എട്ടാം ക്ലാസ്സ്), 9th Standard (ഒൻപതാം ക്ലാസ്സ്), 11th Standard / Plus One (പതിനൊന്നാം ക്ലാസ്സ്) എന്നീ ക്ലാസ്സുകളിലേക്കാണ് പ്രവേശനം ക്ഷണിച്ചിട്ടുള്ളത്."
+  },
+  {
+    "intent": "UNMENTIONED_CLASSES_DEGREE_HOSTEL",
+    "topic": "Inquiries on 10th, 12th, Degree, Fees, Hostel & Facilities (Boundary Handling)",
+    "keywords": [
+      "10-ാം ക്ലാസ്സ്",
+      "10th",
+      "12-ാം ക്ലാസ്സ്",
+      "12th",
+      "bus",
+      "degree",
+      "fees",
+      "hostel",
+      "ഉണ്ടോ",
+      "ഡിഗ്രി",
+      "ഫീസ്",
+      "ബിരുദം",
+      "ഹോസ്റ്റൽ"
+    ],
+    "sample_questions": [
+      "10-ാം ക്ലാസ്സ് പ്രവേശനം നേരിട്ടുണ്ടോ? Manhaj",
+      "10-ാം ക്ലാസ്സ് പ്രവേശനം നേരിട്ടുണ്ടോ? Manhajil",
+      "10-ാം ക്ലാസ്സ് പ്രവേശനം നേരിട്ടുണ്ടോ? ഇവിടെ",
+      "10-ാം ക്ലാസ്സ് പ്രവേശനം നേരിട്ടുണ്ടോ? മൻഹജിൽ",
+      "10th class undo? Manhaj",
+      "10th class undo? Manhajil",
+      "10th class undo? ഇവിടെ",
+      "10th class undo? മൻഹജിൽ"
+    ],
+    "answer": "ലഭ്യമായ ഔദ്യോഗിക വിവരങ്ങൾ പ്രകാരം 2026-27 അധ്യയന വർഷത്തിൽ 8, 9, 11 (8th, 9th, 11th) ക്ലാസുകളിലേക്കാണ് പ്രവേശനം ക്ഷണിച്ചിട്ടുള്ളത്. 10th, 12th, Degree കോഴ്സുകൾ, ഫീസ് വിവരങ്ങൾ, ഹോസ്റ്റൽ/ഗതാഗത സൗകര്യങ്ങൾ എന്നിവയെക്കുറിച്ചുള്ള വ്യക്തമായ വിവരങ്ങൾ ലഭ്യമായ ഔദ്യോഗിക രേഖകളിൽ വ്യക്തമാക്കിയിട്ടില്ല `[SOURCE INFORMATION NOT AVAILABLE]`. കൂടുതൽ വിവരങ്ങൾക്ക് സ്ഥാപനത്തിന്റെ ഓഫീസുമായി (+91 98955 80156) ബന്ധപ്പെടുക."
+  },
+  {
+    "intent": "ADMISSION_REQUIREMENTS_DOCS",
+    "topic": "Required Details & Documents for Admission Form",
+    "keywords": [
+      "details",
+      "dob",
+      "documents",
+      "email",
+      "form",
+      "parents",
+      "phone",
+      "photo",
+      "requirements",
+      "അപേക്ഷിക്കാൻ",
+      "ആവശ്യമായ വിവരങ്ങൾ",
+      "രേഖകൾ"
+    ],
+    "sample_questions": [
+      "Admission form-il address venamo?",
+      "Admission form-il admission requirements enthoioke?",
+      "Admission form-il details required in admission form?",
+      "Admission form-il dob email phone number kodukkanamoo?",
+      "Admission form-il documents needed?",
+      "Admission form-il form fields ethokke?",
+      "Admission form-il parents details kodukkano?",
+      "Admission form-il photo upload undo?"
+    ],
+    "answer": "ഡിജിറ്റൽ അഡ്മിഷൻ പോർട്ടൽ വഴി അപേക്ഷിക്കുമ്പോൾ നൽകേണ്ട വിവരങ്ങൾ:\n1. വിദ്യാർത്ഥിയുടെ പൂർണ്ണ നാമം (Full Name)\n2. ജനന തീയതി (Date of Birth)\n3. വിദ്യാർത്ഥിയുടെയും രക്ഷിതാവിന്റെയും ഇമെയിൽ (Email Address)\n4. ഫോൺ നമ്പറും വാട്ട്സ്ആപ്പ് നമ്പറും (Phone & WhatsApp Number)\n5. വീട്ടു വിലാസം (Residential Address)\n6. പാസ്പോർട്ട് സൈസ് ഫോട്ടോ (Passport Size Photograph)\n7. പിതാവിന്റെയും മാതാവിന്റെയും പേര് (Father's & Mother's Name)\n8. നിലവിലെ വിദ്യാഭ്യാസ യോഗ്യത (Current Educational Qualification)."
+  },
+  {
+    "intent": "DIRECTOR_NAME_ROLE",
+    "topic": "Director Name & Leadership Overview",
+    "keywords": [
+      "ali abdunoor",
+      "bukhari pookkottur",
+      "director",
+      "head",
+      "leader",
+      "principal",
+      "അലി അബ്ദുന്നൂർ",
+      "ആരാണ്",
+      "ഉസ്താദ്",
+      "ഡയറക്ടർ"
+    ],
+    "sample_questions": [
+      "Manhaj director aara?",
+      "Manhaj director details parayamo?",
+      "Manhaj director name?",
+      "Manhaj head name entha?",
+      "Manhaj principal aara?",
+      "Manhaj who is Usthad Ali Abdunoor Bukhari Pookkottur?",
+      "Manhaj who is running manhaj?",
+      "Manhaj who is the director?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയുടെ ഡയറക്ടർ ബഹുമാനപ്പെട്ട ഉസ്താദ് അലി അബ്ദുന്നൂർ ബുഖാരി പൂക്കോട്ടൂർ (Usthad Ali Abdunoor Bukhari Pookkottur) ആണ്. അദ്ദേഹം കേരളത്തിലെ അറിയപ്പെടുന്ന ഇസ്ലാമിക പണ്ഡിതനും പ്രഭാഷകനും വിദ്യാഭ്യാസ വിചക്ഷണനുമാണ്."
+  },
+  {
+    "intent": "DIRECTOR_BACKGROUND_EXPERTISE",
+    "topic": "Director's Background, Scholarly Contributions & Expertise",
+    "keywords": [
+      "books",
+      "expertise",
+      "lectures",
+      "orator",
+      "pookkottur",
+      "scholar",
+      "അറബിക്",
+      "ഗ്രന്ഥങ്ങൾ",
+      "പണ്ഡിതൻ",
+      "പൂക്കോട്ടൂർ",
+      "പ്രഭാഷകൻ",
+      "ഫിഖ്ഹ്"
+    ],
+    "sample_questions": [
+      "Director Usthad's areas of expertise?",
+      "Director Usthad's authored books on islamic topics?",
+      "Director Usthad's background entha?",
+      "Director Usthad's background എന്താണ്?",
+      "Director Usthad's is an orator?",
+      "Director Usthad's qualification and experience?",
+      "Director Usthad's scholarly profile?",
+      "Director Usthad's speeches and lectures famous aano?"
+    ],
+    "answer": "ഉസ്താദ് അലി അബ്ദുന്നൂർ ബുഖാരി പൂക്കോട്ടൂർ ഇസ്ലാമിക തിയോളജി (Islamic Theology), ഫിഖ്ഹ് (Islamic Jurisprudence), അറബിക് ഭാഷ എന്നിവയിൽ അഗാധ പണ്ഡിത്യമുള്ള പ്രമുഖ ഇസ്ലാമിക പണ്ഡിതനും പ്രഭാഷകനുമാണ്. വിവിധ ഇസ്ലാമിക വിഷയങ്ങളിൽ നിരവധി ഗ്രന്ഥങ്ങൾ രചിക്കുകയും പ്രബന്ധങ്ങളും പ്രഭാഷണങ്ങളും അവതരിപ്പിക്കുകയും ചെയ്തിട്ടുണ്ട്. കേരളത്തിലെ ഒട്ടനവധി പ്രമുഖ സ്ഥാപനങ്ങളിൽ അധ്യാപകനായി സേവനമനുഷ്ഠിച്ചിട്ടുള്ള പ്രഗത്ഭനായ വിദ്യാഭ്യാസ വിചക്ഷണനാണ് അദ്ദേഹം."
+  },
+  {
+    "intent": "PROJECTS_OVERVIEW",
+    "topic": "Manhaj Projects Summary & Student Enrichment",
+    "keywords": [
+      "initiatives",
+      "manhaj projects",
+      "motto",
+      "projects",
+      "student development",
+      "എന്തൊക്കെ പ്രൊജക്റ്റുകൾ",
+      "പദ്ധതികൾ",
+      "പ്രൊജക്റ്റുകൾ"
+    ],
+    "sample_questions": [
+      "9 projects?",
+      "9 പ്രൊജക്റ്റുകൾ ഏതൊക്കെയാണ്? Manhaj Projects",
+      "9 പ്രൊജക്റ്റുകൾ ഏതൊക്കെയാണ്? മൻഹജിലെ പദ്ധതികൾ",
+      "9 പ്രൊജക്റ്റുകൾ ഏതൊക്കെയാണ്? മൻഹജ് പ്രൊജക്റ്റുകൾ",
+      "Manhaj Projects 9 പ്രൊജക്റ്റുകൾ ഏതൊക്കെയാണ്?",
+      "Manhaj Projects details parayamo?",
+      "Manhaj Projects entha?",
+      "Manhaj Projects ethokke projects und?"
+    ],
+    "answer": "വിദ്യാർത്ഥികളുടെ ആത്മീയവും വിദ്യാഭ്യാസപരവും സാഹിത്യപരവുമായ സമഗ്ര വികസനം ലക്ഷ്യമാക്കി മൻഹജുൽ ഹിദായ നടപ്പിലാക്കുന്ന വിവിധ പഠന ഇതര സാംസ്കാരിക പദ്ധതികളുടെ സമാഹാരമാണ് മൻഹജ് പ്രൊജക്റ്റുകൾ (Manhaj Projects). ('Nurturing values through quality activities'). ഇതിൽ SABQ, Qur'an Recitation, Special Class, Hizbul Qur'an, Knowledge Court, Library, Kuthub Khana, Arabic Calligraphy, Literary Venues എന്നീ 9 പ്രധാന പദ്ധതികൾ ഉൾപ്പെടുന്നു."
+  },
+  {
+    "intent": "PROJECT_SABQ",
+    "topic": "SABQ Project",
+    "keywords": [
+      "SABQ",
+      "educational engagement",
+      "interpersonal skills",
+      "sabq",
+      "ഇന്ററാക്ഷൻ",
+      "സബ്ഖ്"
+    ],
+    "sample_questions": [
+      "SABQ details parayamo?",
+      "SABQ entha?",
+      "SABQ enthina nadathunne?",
+      "SABQ project details parayamo?",
+      "SABQ project entha?",
+      "SABQ project enthina nadathunne?",
+      "SABQ project purpose entha?",
+      "SABQ project summary entha?"
+    ],
+    "answer": "SABQ എന്നത് വിദ്യാർത്ഥികളുമായി നേരിട്ട് ഇടപഴകി (Personal Interaction) അവരുടെ വിദ്യാഭ്യാസപരമായ പങ്കാളിത്തവും (Educational Engagement) ആശയവിനിമയ ശേഷിയും (Interpersonal Skills) വ്യക്തിത്വ വികസനവും മെച്ചപ്പെടുത്താൻ ലക്ഷ്യമിടുന്ന മൻഹജ് പ്രൊജക്റ്റാണ്."
+  },
+  {
+    "intent": "PROJECT_QURAN_RECITATION",
+    "topic": "Qur'an Recitation Project",
+    "keywords": [
+      "daily quran",
+      "quran recitation",
+      "recitation",
+      "tajweed",
+      "ഖുർആൻ പാരായണം",
+      "തജ്‌വീദ്"
+    ],
+    "sample_questions": [
+      "Qur'an Recitation daily program aano?",
+      "Qur'an Recitation details parayamo?",
+      "Qur'an Recitation entha?",
+      "Qur'an Recitation tajweed undo?",
+      "Qur'an Recitation ഉണ്ടോ?",
+      "Qur'an Recitation എന്താണ്?",
+      "Qur'an Recitation എന്തിനാണ്?",
+      "Qur'an Recitation തജ്‌വീദ് ഉണ്ടോ?"
+    ],
+    "answer": "Qur'an Recitation എന്നത് വിദ്യാർത്ഥികളിൽ ആത്മീയ അച്ചടക്കവും ശ്രദ്ധയും ശരിയായ തജ്‌വീദോട് (Tajweed) കൂടിയുള്ള ഖുർആൻ ഉച്ചാരണവും വളർത്തിയെടുക്കാനായി ദിവസേന നടത്തുന്ന ഖുർആൻ പാരായണ പദ്ധതിയാണ്."
+  },
+  {
+    "intent": "PROJECT_SPECIAL_CLASS",
+    "topic": "Special Class Project",
+    "keywords": [
+      "academic support",
+      "extra class",
+      "special class",
+      "പഠന പിന്തുണ",
+      "സ്പെഷ്യൽ ക്ലാസ്"
+    ],
+    "sample_questions": [
+      "SPECIAL CLASS academic support undo?",
+      "SPECIAL CLASS details parayamo?",
+      "SPECIAL CLASS entha?",
+      "SPECIAL CLASS extra classes undo?",
+      "SPECIAL CLASS എന്താണ്?",
+      "SPECIAL CLASS എന്തിനാണ്?",
+      "SPECIAL CLASS എപ്പോഴാണ് നടക്കുക?",
+      "SPECIAL CLASS സഹായം കിട്ടുമോ?"
+    ],
+    "answer": "Special Class എന്നത് വിദ്യാർത്ഥികൾക്ക് പാഠ്യപദ്ധതിയിൽ മികച്ച പിന്തുണ നൽകാനും ആരും പഠനത്തിൽ പിന്നാക്കം പോകാതിരിക്കാനും വേണ്ടി പ്രത്യേകമായി നടത്തുന്ന അക്കാദമിക് സഹായ ക്ലാസുകളാണ് (Tailored Academic Support Sessions)."
+  },
+  {
+    "intent": "PROJECT_HIZBUL_QURAN",
+    "topic": "Hizbul Qur'an Project",
+    "keywords": [
+      "hifz",
+      "hizbul quran",
+      "memorization",
+      "ഖുർആൻ മനഃപാഠം",
+      "മനഃപാഠം",
+      "ഹിസ്ബുൽ ഖുർആൻ"
+    ],
+    "sample_questions": [
+      "Hizbul Qur'an details parayamo?",
+      "Hizbul Qur'an entha?",
+      "Hizbul Qur'an hifz training undo?",
+      "Hizbul Qur'an memorization project aano?",
+      "Hizbul Qur'an എന്താണ്?",
+      "Hizbul Qur'an എന്തിനാണ്?",
+      "Hizbul Qur'an മനഃപാഠമാക്കാൻ സഹായിക്കുമോ?",
+      "Hizbul Qur'an ലക്ഷ്യം എന്താണ്?"
+    ],
+    "answer": "Hizbul Qur'an എന്നത് വിശുദ്ധ ഖുർആൻ അധ്യായങ്ങൾ മനഃപാഠമാക്കുന്നതിനും (Hifz) അവ ആഴത്തിൽ മനസ്സിലാക്കുന്നതിനുമായി പ്രത്യേകം സജ്ജീകരിച്ചിട്ടുള്ള തീവ്ര ഖുർആൻ പഠന പദ്ധതിയാണ് (Intensive Qur'an Teaching Sessions)."
+  },
+  {
+    "intent": "PROJECT_KNOWLEDGE_COURT",
+    "topic": "Knowledge Court Project",
+    "keywords": [
+      "critical thinking",
+      "debate",
+      "knowledge court",
+      "public speaking",
+      "നോളജ് കോർട്ട്",
+      "പ്രസംഗം",
+      "സംവാദം"
+    ],
+    "sample_questions": [
+      "Knowledge Court debate training undo?",
+      "Knowledge Court details parayamo?",
+      "Knowledge Court entha?",
+      "Knowledge Court public speaking undo?",
+      "Knowledge Court എന്താണ്?",
+      "Knowledge Court എന്തിനാണ്?",
+      "Knowledge Court പ്രസംഗ പരിശീലനം ഉണ്ടോ?",
+      "Knowledge Court സംവാദം ഉണ്ടോ?"
+    ],
+    "answer": "Knowledge Court എന്നത് വിദ്യാർത്ഥികളുടെ സാഹിത്യ കഴിവുകൾ, ചിന്താശേഷി (Critical Thinking), പൊതുപ്രസംഗ ശൈലി (Public Speaking) എന്നിവ അക്കാദമിക് സംവാദങ്ങളിലൂടെയും (Structured Academic Debates) ചർച്ചകളിലൂടെയും വികസിപ്പിക്കുന്നതിനുള്ള വേദിയാണ്."
+  },
+  {
+    "intent": "PROJECT_LIBRARY",
+    "topic": "Library Project",
+    "keywords": [
+      "books",
+      "library",
+      "reading habits",
+      "research skills",
+      "പുസ്തകങ്ങൾ",
+      "ലൈബ്രറി",
+      "വായനശാല"
+    ],
+    "sample_questions": [
+      "Library project books access undo?",
+      "Library project details parayamo?",
+      "Library project entha?",
+      "Library project library facility undo?",
+      "Library project ഉണ്ടോ?",
+      "Library project എന്താണ്?",
+      "Library project പുസ്തകങ്ങൾ ഉണ്ടോ?",
+      "Library project വായനാശാല സൗകര്യം ഉണ്ടോ?"
+    ],
+    "answer": "Library എന്നത് വിദ്യാർത്ഥികളിൽ വായനാശീലവും (Reading Habits) ഗവേഷണ താല്പര്യവും (Research Skills) വളർത്തുന്നതിനായി വൻ പുസ്തക ശേഖരവും തുറന്ന വായനാ സൗകര്യവും നൽകുന്ന ക്യാമ്പസ് ലൈബ്രറി പദ്ധതിയാണ്."
+  },
+  {
+    "intent": "PROJECT_KUTHUB_KHANA",
+    "topic": "Kuthub Khana Project",
+    "keywords": [
+      "biographies",
+      "classical works",
+      "kuthub khana",
+      "scholars",
+      "കുതുബ് ഖാന",
+      "ഗ്രന്ഥങ്ങൾ",
+      "പണ്ഡിതന്മാർ"
+    ],
+    "sample_questions": [
+      "Kuthub Khana classical texts padikkumo?",
+      "Kuthub Khana details parayamo?",
+      "Kuthub Khana entha?",
+      "Kuthub Khana study circle aano?",
+      "Kuthub Khana എന്താണ്?",
+      "Kuthub Khana എന്തിനാണ്?",
+      "Kuthub Khana പഠന കൂട്ടായ്മയാണോ?",
+      "Kuthub Khana രചനകൾ പഠിക്കാമോ?"
+    ],
+    "answer": "Kuthub Khana എന്നത് പ്രശസ്തരായ ഇസ്ലാമിക പണ്ഡിതന്മാരുടെയും ചരിത്രകാരന്മാരുടെയും ജീവചരിത്രങ്ങളും അവരുടെ ക്ലാസിക്കൽ രചനകളും ഗ്രന്ഥങ്ങളും ആഴത്തിൽ പഠിക്കുന്നതിനുള്ള ഉന്നത പഠന കൂട്ടായ്മയാണ് (Advanced Study Circle)."
+  },
+  {
+    "intent": "PROJECT_ARABIC_CALLIGRAPHY",
+    "topic": "Arabic Calligraphy Project",
+    "keywords": [
+      "arabic calligraphy",
+      "art",
+      "calligraphy",
+      "അറബിക് കാലിഗ്രാഫി",
+      "കാലിഗ്രാഫി",
+      "ചാരുലേഖനം",
+      "വര"
+    ],
+    "sample_questions": [
+      "Arabic Calligraphy art class undo?",
+      "Arabic Calligraphy calligraphy training undo?",
+      "Arabic Calligraphy details parayamo?",
+      "Arabic Calligraphy entha?",
+      "Arabic Calligraphy ഉണ്ടോ?",
+      "Arabic Calligraphy എന്താണ്?",
+      "Arabic Calligraphy പഠിപ്പിക്കുമോ?",
+      "Arabic Calligraphy പരിശീലനം തരുമോ?"
+    ],
+    "answer": "Arabic Calligraphy എന്നത് ഇസ്ലാമിക കലാ പാരമ്പര്യം കാത്തുസൂക്ഷിച്ചുകൊണ്ട്, താല്പര്യമുള്ള വിദ്യാർത്ഥികൾക്ക് പരമ്പരാഗത അറബിക് ചാരുലേഖന കല (Traditional Arabic Calligraphy Art) പരിശീലനം നൽകുന്ന പദ്ധതിയാണ്."
+  },
+  {
+    "intent": "PROJECT_LITERARY_VENUES",
+    "topic": "Literary Venues Project",
+    "keywords": [
+      "audience interaction",
+      "literary venues",
+      "stage practice",
+      "ലിറ്റററി വെന്യൂസ്",
+      "വേദി",
+      "സാഹിത്യ വേദികൾ"
+    ],
+    "sample_questions": [
+      "Literary Venues details parayamo?",
+      "Literary Venues entha?",
+      "Literary Venues presentation training undo?",
+      "Literary Venues stage practice undo?",
+      "Literary Venues എന്താണ്?",
+      "Literary Venues എന്തിനാണ്?",
+      "Literary Venues പരിശീലനം തരുമോ?",
+      "Literary Venues വേദികൾ ഉണ്ടോ?"
+    ],
+    "answer": "Literary Venues എന്നത് വിദ്യാർത്ഥികൾക്ക് വലിയ ജനക്കൂട്ടത്തിന് മുന്നിൽ പ്രബന്ധങ്ങൾ അവതരിപ്പിക്കാനും സംവാദങ്ങൾ നടത്താനും സധൈര്യം ആശയങ്ങൾ പങ്കുവെക്കാനുമുള്ള പ്രായോഗിക വേദികളും പരിശീലനവും (Practical Training Grounds) നൽകുന്ന പദ്ധതിയാണ്."
+  },
+  {
+    "intent": "FESTIVAL_SCALE_DURATION",
+    "topic": "Festival Scale, Duration & Venues",
+    "keywords": [
+      "2 days",
+      "2 stages",
+      "70+ events",
+      "duration",
+      "programs",
+      "stages",
+      "എത്ര ദിവസം",
+      "എത്ര മത്സരങ്ങൾ",
+      "എത്ര സ്റ്റേജ്"
+    ],
+    "sample_questions": [
+      "2 days fest?",
+      "70+ events?",
+      "Alif Fest duration entha?",
+      "Alif Fest ethra divasam und?",
+      "Alif Fest ethra programs und?",
+      "Alif Fest ethra stages und?",
+      "Alif Fest എത്ര ദിവസമുണ്ട്?",
+      "Alif Fest എത്ര പരിപാടികൾ ഉണ്ട്?"
+    ],
+    "answer": "അലിഫ് ഫെസ്റ്റിവൽ (Alif Festival) 2 ദിവസങ്ങളിലായി (2 Days Continuous Celebration), 2 പ്രധാന വേദി/സ്റ്റേജുകളിലായി (2 Main Stages), 70-ലധികം വിവിധ മത്സര ഇനങ്ങളോടെയാണ് (70+ Programs & Competitions) സംഘടിപ്പിക്കുന്നത്."
+  },
+  {
+    "intent": "FESTIVAL_ART_FIGHT",
+    "topic": "Art Fight Category (Off-Stage / Creative Competitions)",
+    "keywords": [
+      "art fight",
+      "calligraphy",
+      "drawing",
+      "essay",
+      "hifz",
+      "nahv",
+      "off stage",
+      "poster",
+      "sarf",
+      "translation",
+      "എഴുത്ത്",
+      "വിവർത്തനം"
+    ],
+    "sample_questions": [
+      "Art Fight category details parayamo?",
+      "Art Fight category entha?",
+      "Art Fight category essay writing undo?",
+      "Art Fight category translation competition undo?",
+      "Art Fight category ഉപന്യാസ രചന ഉണ്ടോ?",
+      "Art Fight category എന്താണ്?",
+      "Art Fight category ഏതൊക്കെയാണ് മത്സരങ്ങൾ?",
+      "Art Fight category ചിത്രരചന ഉണ്ടോ?"
+    ],
+    "answer": "Art Fight എന്നത് അലിഫ് ഫെസ്റ്റിവലിലെ രചനാ-സർഗ്ഗാത്മക ഇനങ്ങളുടെ വിഭാഗമാണ്. ഇതിൽ English Essay Writing, General Essay, Translation (Arabic/English/Malayalam), Poster & E-Poster Designing, Spelling 'B', Poem Writing, Pencil Drawing, Caption Writing, Water Colouring, Hifz, Calligraphy, Sarf Test & Nahv Test തുടങ്ങിയ മത്സരങ്ങൾ ഉൾപ്പെടുന്നു."
+  },
+  {
+    "intent": "FESTIVAL_STAGE_EVENTS",
+    "topic": "Stage Events Category (On-Stage Performances)",
+    "keywords": [
+      "elocution",
+      "madh song",
+      "qiraath",
+      "stage events",
+      "ഖവ്വാലി",
+      "ഖുതുബ",
+      "ഖുർആൻ ഓത്ത്",
+      "തദ്രീസ്",
+      "പ്രസംഗം",
+      "മദ്ഹ് ഗാനം",
+      "മാപ്പിളപ്പാട്ട്",
+      "വഅള്"
+    ],
+    "sample_questions": [
+      "Stage Events elocution undo?",
+      "Stage Events ethokke items und?",
+      "Stage Events mappilappattu undo?",
+      "Stage Events qiraath madh song undo?",
+      "Stage Events ഏതൊക്കെയാണ് മത്സരങ്ങൾ?",
+      "Stage Events പ്രസംഗ മത്സരം ഉണ്ടോ?",
+      "Stage Events മദ്ഹ് പാട്ട് ഉണ്ടോ?",
+      "Stage Events മാപ്പിളപ്പാട്ട് ഉണ്ടോ?"
+    ],
+    "answer": "Stage Events എന്നത് അലിഫ് ഫെസ്റ്റിവലിലെ വേദിയരങ്ങിലെ പ്രകടന മത്സരങ്ങളാണ്. ഇതിൽ Qira'ath (ഖുർആൻ ഓത്ത്), Madh Song (മദ്ഹ് ഗാനം), Arabic & English Elocution (പ്രസംഗം), Khutba (ഖുതുബ പ്രസംഗം), Thadrees (അധ്യാപന മാതൃക), Va'al (മതപ്രഭാഷണം), Qawali (ഖവ്വാലി), Mala Recitation (മാല പാട്ട്), Mappila Pattu (മാപ്പിളപ്പാട്ട്) തുടങ്ങിയവ ഉൾപ്പെടുന്നു."
+  },
+  {
+    "intent": "FESTIVAL_BRACKETS",
+    "topic": "Competition Brackets (Senior, Junior, Sub Junior, General)",
+    "keywords": [
+      "brackets",
+      "categories",
+      "general",
+      "junior",
+      "senior",
+      "sub junior",
+      "ജനറൽ",
+      "ജൂനിയർ",
+      "വിഭാഗങ്ങൾ",
+      "സബ് ജൂനിയർ",
+      "സീനിയർ"
+    ],
+    "sample_questions": [
+      "Alif fest categories ethokke categories und?",
+      "Alif fest categories junior category items?",
+      "Alif fest categories senior category items entha?",
+      "Alif fest categories sub junior items?",
+      "Alif fest categories ഏതൊക്കെയാണ്?",
+      "Alif fest categories ജനറൽ കാറ്റഗറി എന്താണ്?",
+      "Alif fest categories ജൂനിയർ വിഭാഗത്തിൽ എന്തൊക്കെയുണ്ട്?",
+      "Alif fest categories സീനിയർ വിഭാഗത്തിൽ എന്തൊക്കെ ഉണ്ട്?"
+    ],
+    "answer": "അലിഫ് ഫെസ്റ്റിവലിൽ മത്സരങ്ങൾ 4 പ്രധാന വിഭാഗങ്ങളിലായി (Brackets) തിർച്ചപ്പെടുത്തിയിരിക്കുന്നു:\n1. **Senior Category**: ഖിറാഅത്ത്, പ്രസംഗം, വഅള്, മദ്ഹ് ഗാനം, മാപ്പിളപ്പാട്ട്, തദ്രീസ്, ഹിഫ്സ്, ഉപന്യാസം, ക്വിസ്, മുശാവറ അൽഫിയ്യ, നഹ്വ് ടെസ്റ്റ്, ഇ-പോസ്റ്റർ തുടങ്ങിയവ.\n2. **Junior Category**: ഖിറാഅത്ത്, പ്രസംഗം, വഅള്, മദ്ഹ് ഗാനം, സർഫ് ടെസ്റ്റ്, കഥ/കവിത രചന, സ്പെല്ലിംഗ് ബീ, കാലിഗ്രാഫി, വാട്ടർ കളറിംഗ് തുടങ്ങിയവ.\n3. **Sub Junior Category**: ഖിറാഅത്ത്, പ്രസംഗം, മദ്ഹ് ഗാനം, നാഅ്ത്, പെൻസിൽ ഡ്രോയിംഗ്, ക്വിസ്, കഥ രചന തുടങ്ങിയവ.\n4. **General Category**: ബൈലിംഗ്വൽ പ്രസംഗം, ബുക്ക് ഡിസ്കഷൻ, ഗ്രൂപ്പ് സോങ് (A & B), നശീദ, ഖവ്വാലി, ഖുതുബ, സ്പോർട്സ് മാഗസിൻ, കൊളാഷ് തുടങ്ങിയവ."
+  },
+  {
+    "intent": "RESULTS_PORTAL",
+    "topic": "Alif Festival Results & Digital Results Portal",
+    "keywords": [
+      "certificate",
+      "evide nokkam",
+      "result",
+      "results",
+      "നോക്കാൻ",
+      "പോർട്ടൽ",
+      "ഫലം",
+      "ഫലപ്രഖ്യാപനം",
+      "മാർക്ക്",
+      "റിസൾട്ട്",
+      "സർട്ടിഫിക്കറ്റ്"
+    ],
+    "sample_questions": [
+      "Alif result certificate online aayi kittumo?",
+      "Alif result evide nokkam?",
+      "Alif result how to check?",
+      "Alif result portal link entha?",
+      "Alif result publish cheytho?",
+      "Alif result എങ്ങനെ കാണാം?",
+      "Alif result എവിടെ നോക്കാം?",
+      "Alif result എവിടെ ലഭ്യമാകും?"
+    ],
+    "answer": "അലിഫ് ഫെസ്റ്റിവൽ മത്സര ഫലങ്ങൾ അറിയാൻ ലൈവ് സെർച്ച് സൗകര്യമുള്ള ഡിജിറ്റൽ റിസൾട്ട് പോർട്ടൽ (Digital Results Portal) ലഭ്യമാണ്. വെബ്സൈറ്റിലെ `Manhajul-fest.html#results` വഴി കാറ്റഗറി തിരിച്ച് റിസൾട്ടുകൾ കാണാനും ഡിജിറ്റൽ സർട്ടിഫിക്കറ്റുകൾ (Result Certificates) ഡൗൺലോഡ് ചെയ്യാനും സാധിക്കും."
+  },
+  {
+    "intent": "DIGITAL_INFRASTRUCTURE",
+    "topic": "Digital Services, Website & Alif Gallery",
+    "keywords": [
+      "alif gallery",
+      "digital",
+      "gallery",
+      "photos",
+      "tracking",
+      "web portal",
+      "website",
+      "ഓൺലൈൻ",
+      "ഗാലറി",
+      "ഫോട്ടോകൾ"
+    ],
+    "sample_questions": [
+      "Alif Gallery alif gallery link entha?",
+      "Alif Gallery campus photos evide kitum?",
+      "Alif Gallery url entha?",
+      "Alif Gallery website features entha?",
+      "Alif Gallery എന്താണ്?",
+      "Alif Gallery എവിടെ കാണാം?",
+      "Alif Gallery ഏതാണ്?",
+      "Alif Gallery ഡിജിറ്റൽ സേവനങ്ങൾ ഏതൊക്കെയാണ്?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയുടെ ഔദ്യോഗിക വെബ്സൈറ്റ്: `https://manhajulhidaya.vercel.app/`. ഇതിൽ സ്ഥാപനത്തിന്റെ വിവരങ്ങൾ, ആർട്സ് ഫെസ്റ്റ് ചിത്രങ്ങൾ കാണാനുള്ള 'അലിഫ് ഗാലറി' (`alif-gallery.html`), ഓൺലൈൻ അഡ്മിഷൻ പോർട്ടൽ, ലൈവ് റിസൾട്ട് പോർട്ടൽ തുടങ്ങിയ ഡിജിറ്റൽ സേവനങ്ങൾ സജ്ജീകരിച്ചിട്ടുണ്ട്."
+  },
+  {
+    "intent": "CAMPUS_INFRASTRUCTURE",
+    "topic": "Campus Facilities & Infrastructure",
+    "keywords": [
+      "campus",
+      "facilities",
+      "kuthub khana",
+      "library",
+      "ക്യാമ്പസ്",
+      "പഠനാന്തരീക്ഷം",
+      "സൗകര്യം",
+      "സൗകര്യങ്ങൾ"
+    ],
+    "sample_questions": [
+      "Campus campus environment engane?",
+      "Campus facilities entha?",
+      "Campus features entha?",
+      "Campus infrastructure details?",
+      "Campus എന്തൊക്കെ സംവിധാനങ്ങളുണ്ട്?",
+      "Campus പഠനാന്തരീക്ഷം എങ്ങനെയുണ്ട്?",
+      "Campus വിശേഷങ്ങൾ എന്തൊക്കെയാണ്?",
+      "Campus സൗകര്യങ്ങൾ എന്തൊക്കെയാണ്?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായ ക്യാമ്പസ്സിൽ 2+ പഠന വിഭാഗങ്ങളും, വൻ പുസ്തക ശേഖരമുള്ള ലൈബ്രറിയും (Library), ഉന്നത പഠനത്തിനുള്ള കുതുബ് ഖാനയും (Kuthub Khana), ഡിജിറ്റൽ സൗകര്യങ്ങളും, സമാധാനപരമായ ഇസ്ലാമിക പഠനാന്തരീക്ഷവും ഒരുക്കിയിട്ടുണ്ട്."
+  },
+  {
+    "intent": "CONTACT_PHONE_WHATSAPP",
+    "topic": "Phone Line & WhatsApp Contact Widget",
+    "keywords": [
+      "+91 98955 80156",
+      "call",
+      "contact",
+      "number",
+      "phone",
+      "phone number",
+      "whatsapp",
+      "നമ്പർ",
+      "ഫോൺ",
+      "ബന്ധപ്പെടാൻ",
+      "വാട്ട്സ്ആപ്പ്"
+    ],
+    "sample_questions": [
+      "Contact number call number entha?",
+      "Contact number entha?",
+      "Contact number thurmo?",
+      "Contact number whatsapp number entha?",
+      "Contact number എന്താണ്?",
+      "Contact number തരുമോ?",
+      "Contact number വാട്ട്സ്ആപ്പിൽ ബന്ധപ്പെടാമോ?",
+      "Contact number വിളിക്കാൻ നമ്പർ തരുമോ?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായ ഫോൺ / വാട്ട്സ്ആപ്പ് നമ്പർ: **+91 98955 80156** (വെബ്സൈറ്റിലെ വാട്ട്സ്ആപ്പ് വിഡ്ജറ്റ് വഴിയും നേരിട്ട് മെസ്സേജ് അയക്കാം)."
+  },
+  {
+    "intent": "CONTACT_EMAIL_ADDRESS",
+    "topic": "Official Email & Postal Address",
+    "keywords": [
+      "email",
+      "gmail",
+      "links",
+      "mail",
+      "manhajulhidayacm@gmail.com",
+      "url",
+      "ഇമെയിൽ",
+      "ഇമെയിൽ ഐഡി",
+      "വിലാസം"
+    ],
+    "sample_questions": [
+      "Email address entha?",
+      "Email address gmail address entha?",
+      "Email address official email ID?",
+      "Email address thumo?",
+      "Email address എന്താണ്?",
+      "Email address തരുമോ?",
+      "Email address മെയിൽ അയക്കുന്നത് എങ്ങനെ?",
+      "Email address വിലാസം എന്താണ്?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയുടെ ഔദ്യോഗിക ഇമെയിൽ വിലാസം: **manhajulhidayacm@gmail.com**\nവിലാസം: Al Manhajul Hidaya, Centre Nediyiruppu, Kondotty, Malappuram DT, Kerala, India – 673638.\nഔദ്യോഗിക വെബ്സൈറ്റ്: `https://manhajulhidaya.vercel.app/`"
+  },
+  {
+    "intent": "SOCIAL_MEDIA_HANDLES",
+    "topic": "Social Media Handles (YouTube, Instagram, Facebook)",
+    "keywords": [
+      "facebook",
+      "handles",
+      "instagram",
+      "social media",
+      "youtube",
+      "ഇൻസ്റ്റാഗ്രാം",
+      "ചാനൽ",
+      "പേജ്",
+      "ഫേസ്ബുക്ക്",
+      "യൂട്യൂബ്"
+    ],
+    "sample_questions": [
+      "Facebook page handles entha?",
+      "Facebook page insta id entha?",
+      "Facebook page undo?",
+      "Facebook page youtube channel name entha?",
+      "Facebook page ഉണ്ടോ?",
+      "Facebook page ഐഡികൾ ഏതൊക്കെയാണ്?",
+      "Facebook page പേര് എന്താണ്?",
+      "Facebook page ലിങ്ക് കിട്ടുമോ?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയുടെ ഔദ്യോഗിക സോഷ്യൽ മീഡിയ അക്കൗണ്ടുകൾ:\n- **YouTube:** `@manhajulhidaya` / `@manhajulhidaya2`\n- **Instagram:** `@manhajulhidaya` / `@manhajul_hidaya`\n- **Facebook:** `@manhajulhidaya`"
+  },
+  {
+    "intent": "GREETINGS_CHATBOT",
+    "topic": "Greetings & Chatbot Self-Introduction",
+    "keywords": [
+      "assalamu alaikum",
+      "bot",
+      "hello",
+      "hi",
+      "salam",
+      "അസ്സലാമു അലൈക്കും",
+      "ആരാണ് നീ",
+      "സലാം",
+      "ഹലോ",
+      "ഹായ്"
+    ],
+    "sample_questions": [
+      "Assalamu Alaikum hai",
+      "Assalamu Alaikum hello bot",
+      "Assalamu Alaikum what can you do?",
+      "Assalamu Alaikum who are you?",
+      "Assalamu Alaikum ആരാണ് നിങ്ങൾ?",
+      "Assalamu Alaikum എന്തൊക്കെയുണ്ട് വിശേഷം?",
+      "Assalamu Alaikum സഹായം വേണം",
+      "Assalamu Alaikum സുഖമാണോ?"
+    ],
+    "answer": "വഅലൈക്കും അസ്സലാം വറഹ്മത്തുല്ലാഹ്! ഞാൻ മൻഹജുൽ ഹിദായയുടെ (Manhajul Hidaya) എഐ അസിസ്റ്റന്റാണ്. സ്ഥാപനത്തെക്കുറിച്ചും, അഡ്മിഷൻ, കോഴ്സുകൾ, മൻഹജ് പ്രൊജക്റ്റുകൾ, അലിഫ് ഫെസ്റ്റിവൽ, ഡയറക്ടർ എന്നിവയെക്കുറിച്ചുമുള്ള സംശയങ്ങൾക്ക് സഹായിക്കാം. 😊"
+  },
+  {
+    "intent": "GENERAL_CASUAL_QUERIES",
+    "topic": "General Casual Queries (അവിടെ എന്തൊക്കെയുണ്ട്?, ഒന്ന് പറഞ്ഞുതരാമോ?)",
+    "keywords": [
+      "details parayamo",
+      "enthokkeyund",
+      "അവിടെ എന്തൊക്കെയുണ്ട്",
+      "ഒന്ന് പറഞ്ഞുതരാമോ",
+      "കാര്യം എന്താ",
+      "പറയോ",
+      "വിവരങ്ങൾ",
+      "വിശദീകരിക്കാമോ"
+    ],
+    "sample_questions": [
+      "Ivide details parayamo?",
+      "Ivide enthanu nadakkunne?",
+      "Ivide enthokkeya ullath?",
+      "Ivide kurachu parayamo?",
+      "Ivide എന്താണ് സംഭവം?",
+      "Ivide എന്തൊക്കെയുണ്ട്?",
+      "Ivide ഒന്ന് പറഞ്ഞുതരാമോ?",
+      "Ivide കാര്യം എന്താ?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയിൽ (Manhajul Hidaya) പരമ്പരാഗത ഇസ്ലാമിക പാഠ്യവിഷയങ്ങളും ഇംഗ്ലീഷ്, അറബിക്, ഉർദു തുടങ്ങിയ ഭാഷാ പഠനങ്ങളും നൽകുന്നുണ്ട്. കൂടാതെ വിദ്യാർത്ഥികളുടെ സമഗ്ര വളർച്ചക്കായി 9 മൻഹജ് പ്രൊജക്റ്റുകളും (SABQ, Hizbul Qur'an, Calligraphy മുതലായവ) വാർഷിക കലാമേളയായ 'അലിഫ് ഫെസ്റ്റിവലും' (Alif Fest) ഇവിടെ സംഘടിപ്പിക്കുന്നു. 2026-27 വർഷത്തെ അഡ്മിഷൻ (8, 9, 11 ക്ലാസുകളിലേക്ക്) നിലവിൽ നടന്നുകൊണ്ടിരിക്കുന്നു."
+  },
+  {
+    "intent": "REPUTATION_OPINION_QUERIES",
+    "topic": "Opinion, Reputation & Rumour Handling (Strict Neutral Source Response)",
+    "keywords": [
+      "good or bad",
+      "mosham",
+      "nallathano",
+      "reviews",
+      "അഭിപ്രായങ്ങൾ",
+      "കൊള്ളാമോ",
+      "നല്ലതാണോ",
+      "മോശം",
+      "വിലയിരുത്തൽ"
+    ],
+    "sample_questions": [
+      "Manhaj good or bad?",
+      "Manhaj moshamanennu kett neraano?",
+      "Manhaj nallathano?",
+      "Manhaj padikkan kollamo?",
+      "Manhaj reputation entha?",
+      "Manhaj reviews entha?",
+      "Manhaj എങ്ങനെയുണ്ട്?",
+      "Manhaj ഗുണനിലവാരം എങ്ങനെയാണ്?"
+    ],
+    "answer": "മൻഹജുൽ ഹിദായയെ നല്ലതോ മോശമോ എന്ന് വ്യക്തിപരമായി വിലയിരുത്തുന്ന സ്വകാര്യ അഭിപ്രായങ്ങളോ റേറ്റിംഗുകളോ ഔദ്യോഗിക രേഖകളിൽ നൽകിയിട്ടില്ല. എന്നാൽ 10+ വർഷത്തെ പ്രവർത്തന പാരമ്പര്യമുള്ള ഈ സ്ഥാപനം പരമ്പരാഗത ഇസ്ലാമിക മൂല്യങ്ങളും ആധുനിക സാങ്കേതിക വിദ്യാഭ്യാസവും സംയോജിപ്പിച്ച് ഉന്നത നിലവാരമുള്ള ഇസ്ലാമിക പണ്ഡിതന്മാരെ വാർത്തെടുക്കാൻ പ്രതിജ്ഞാബദ്ധമായി പ്രവർത്തിക്കുന്നു."
+  },
+  {
+    "intent": "AMBIGUOUS_VISIT_SEAT_QUERIES",
+    "topic": "Ambiguous Inquiries (വരാൻ പറ്റുമോ?, കിട്ടുമോ?, സീറ്റ്)",
+    "keywords": [
+      "kittumo",
+      "pattumo",
+      "seat",
+      "varan",
+      "കിട്ടുമോ",
+      "പറ്റുമോ",
+      "ലഭിക്കുമോ",
+      "വരാൻ",
+      "സീറ്റ്",
+      "സൗകര്യം"
+    ],
+    "sample_questions": [
+      "Ivide admission kitumoo?",
+      "Ivide can I join directly?",
+      "Ivide direct visit cheyyaan pattumo?",
+      "Ivide seat kittumo?",
+      "Ivide varan pattumo?",
+      "Ivide നേരിട്ട് വരാമോ?",
+      "Ivide പ്രവേശനം കിട്ടുമോ?",
+      "Ivide വരാൻ പറ്റുമോ?"
+    ],
+    "answer": "അഡ്മിഷനുമായി (8, 9, 11 ക്ലാസുകളിലേക്ക്) ബന്ധപ്പെട്ട സീറ്റ് ലഭ്യതയ്ക്കും ക്യാമ്പസ് സന്ദർശനത്തിനും മൻഹജുൽ ഹിദായയുടെ ഔദ്യോഗിക ഫോൺ നമ്പറിൽ (+91 98955 80156) മുൻകൂട്ടി ബന്ധപ്പെടുകയോ വെബ്സൈറ്റിലെ ഓൺലൈൻ അഡ്മിഷൻ ഫോം വഴി അപേക്ഷിക്കുകയോ ചെയ്യാവുന്നതാണ്."
+  },
+  {
+    "intent": "UNKNOWN_FALLBACK_INTENT",
+    "topic": "Unknown / Out-of-Scope Fallback Responses",
+    "keywords": [
+      "fallback",
+      "out of scope",
+      "unknown",
+      "അറിയില്ല",
+      "മറ്റുള്ളവ",
+      "ലഭ്യമല്ല",
+      "വ്യക്തമല്ല"
+    ],
+    "sample_questions": [
+      "Manhajil bus stop distance?",
+      "Manhajil canteen menu entha?",
+      "Manhajil mess food menu?",
+      "Manhajil sports ground undo?",
+      "Manhajil കാന്റീൻ ഫുഡ് മെനു എന്താണ്?",
+      "Manhajil ക്രിക്കറ്റ് ഗ്രൗണ്ട് ഉണ്ടോ?",
+      "Manhajil ബസ് ഫെയർ എത്രയാണ്?",
+      "Manhajil വൈഫൈ പാസ്‌വേഡ് എന്താണ്?"
+    ],
+    "answer": "ഈ കാര്യത്തെക്കുറിച്ചുള്ള വ്യക്തമായ വിവരം ഇപ്പോഴത്തെ വിവരങ്ങളിൽ ലഭ്യമല്ല. മറ്റൊരു രീതിയിൽ ചോദിച്ചുനോക്കാമോ? (കൂടുതൽ വിവരങ്ങൾക്ക് ഔദ്യോഗിക ഫോൺ നമ്പർ: +91 98955 80156)"
+  }
+]
