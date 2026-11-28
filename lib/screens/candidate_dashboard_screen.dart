@@ -541,13 +541,15 @@ class _CandidateDashboardScreenState extends State<CandidateDashboardScreen> {
         ),
 
         // 2x2 Services Grid
-        GridView.count(
+        GridView(
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),
-          crossAxisCount: 2,
-          crossAxisSpacing: 15,
-          mainAxisSpacing: 15,
-          mainAxisExtent: 100,
+          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+            crossAxisCount: 2,
+            crossAxisSpacing: 15,
+            mainAxisSpacing: 15,
+            mainAxisExtent: 100,
+          ),
           children: [
             _ServiceActionTile(
               icon: FontAwesomeIcons.bookOpen,
